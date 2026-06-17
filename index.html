@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jeep Wrangler — Forest Trail Driving Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="container"></div>
+  <div id="hud"></div>
+  <div id="loader">
+    <div class="spinner"></div>
+    <div class="loader-text">Building forest…</div>
+  </div>
+
+  <!-- Three.js (local, offline-ready) -->
+  <script src="js/three.min.js"></script>
+  <!-- Procedural textures -->
+  <script src="js/textures.js"></script>
+  <!-- Jeep Wrangler model -->
+  <script src="js/jeep.js"></script>
+  <!-- Procedural world -->
+  <script src="js/world.js"></script>
+  <!-- Main sim -->
+  <script src="js/main.js"></script>
+
+  <script>
+    // Hide loader after first frame
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        const l = document.getElementById('loader');
+        if (l) l.classList.add('hidden');
+      }, 600);
+    });
+  </script>
+</body>
+</html>
